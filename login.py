@@ -3,7 +3,7 @@ import streamlit as st
 
 #cadastando página
 pagina_inicial = st.Page("pages/inicial.py")
-navegacao = st.navigation([pagina_inicial])
+navegacao_inicial = st.navigation([pagina_inicial])
 
 #Sistema reinicialização
 if "logado" not in st.session_state:
@@ -40,5 +40,5 @@ if st.session_state.logado == False:
     else:
         pass
 else:
-    navegacao.run()
+    navegacao_inicial.run()
     
