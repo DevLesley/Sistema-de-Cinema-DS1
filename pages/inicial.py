@@ -31,7 +31,8 @@ def func_load(Logado):
         )
     return Opcao
 if st.session_state == False:
-    Opcao = func_load(1)
+    func_load(1)
+Opcao = func_load(1)
 #Botão:
 Seguir = st.button("Confirma")
 
@@ -45,4 +46,3 @@ if Opcao == "Cadastrar Convidado" and Seguir == True:
 if Opcao == "Relatório geral" and Seguir == True:
     st.session_state.rerun = True
     navegacao_relatorio.run()
-if Seguir == True and st.session_state.rerun == True:

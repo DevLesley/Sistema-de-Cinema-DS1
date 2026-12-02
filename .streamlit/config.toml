@@ -1,0 +1,8 @@
+#tema e configuração de visual streamlit
+
+[theme]
+primaryColor = "#4d22b3"
+backgroundColor = "#151524"
+secondaryBackgroundColor = "#201734"
+textColor = "#fae3e3"
+font = "Poppins"
