@@ -1,8 +1,8 @@
-#tema e configuração de visual streamlit
+# Tema e configuração visual do Streamlit
 
 [theme]
-primaryColor = "#4d22b3"
-backgroundColor = "#151524"
-secondaryBackgroundColor = "#201734"
-textColor = "#fae3e3"
+primaryColor = "#FF243D"
+backgroundColor = "#100608"
+secondaryBackgroundColor = "#2B1117"
+textColor = "#f7ffef"
 font = "Poppins"

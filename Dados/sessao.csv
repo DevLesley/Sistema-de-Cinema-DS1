@@ -1,11 +1,31 @@
 filme,sala,sessao,sessao2,dia
-Velozes e Curiosos,1,10:00,17:00,Segunda-Feira
-O Senhor dos Pastéis,2,10:00,17:00,Segunda-Feira
-Missão Impossível: Esqueci a Senha,3,10:00,17:00,Segunda-Feira
-De Volta para o Sofá,1,17:00,10:00,Quarta-Feira
-Jurassic Lanche,2,17:00,10:00,Quarta-Feira
-A Hora do Recreio Final,3,17:00,10:00,Quarta-Feira
-Procurando o Wi-Fi,1,10:00,17:00,Sexta-Feira
-O Poderoso Chefão de Cozinha,2,10:00,17:00,Sexta-Feira
-Harry Pote e a Pedra Sociológica,3,10:00,17:00,Sabádo
-Os Vingativos do Condomínio,1,17:00,10:00,Sábado
+Velozes e Curiosos,1,10:00,17:00,Segunda-feira
+Velozes e Curiosos,2,11:00,13:00,Domingo
+Velozes e Curiosos,3,14:00,20:00,Terça-feira
+O Senhor dos Pastéis,1,16:00,20:00,Terça-feira
+O Senhor dos Pastéis,2,10:00,17:00,Segunda-feira
+O Senhor dos Pastéis,3,10:00,16:00,Terça-feira
+Missão Impossível: Esqueci a Senha,1,10:00,17:00,Domingo
+Missão Impossível: Esqueci a Senha,3,10:00,17:00,Segunda-feira
+Missão Impossível: Esqueci a Senha,3,16:00,19:30,Sexta-feira
+De Volta para o Sofá,1,10:00,17:00,Quarta-feira
+De Volta para o Sofá,2,16:00,19:00,Sábado
+De Volta para o Sofá,3,13:30,20:30,Quinta-feira
+Jurassic Lanche,1,14:30,20:00,Quarta-feira
+Jurassic Lanche,2,10:00,17:00,Quarta-feira
+Jurassic Lanche,3,09:00,17:00,Quinta-feira
+A Hora do Recreio Final,1,10:00,17:00,Sábado
+A Hora do Recreio Final,2,10:00,17:00,Sexta-feira
+A Hora do Recreio Final,3,10:00,17:00,Domingo
+Procurando o Wi-Fi,1,10:00,17:00,Sexta-feira
+Procurando o Wi-Fi,2,14:00,17:00,Terça-feira
+Procurando o Wi-Fi,3,14:30,20:30,Segunda-feira
+O Poderoso Chefão de Cozinha,1,10:00,17:00,Quinta-feira
+O Poderoso Chefão de Cozinha,2,14:30,20:30,Sexta-feira
+O Poderoso Chefão de Cozinha,3,10:00,17:00,Sábado
+Harry Pote e a Pedra Sociológica,1,14:30,20:30,Sábado
+Harry Pote e a Pedra Sociológica,2,16:00,20:30,Domingo
+Harry Pote e a Pedra Sociológica,3,14:30,20:30,Quarta-feira
+Os Vingativos do Condomínio,1,14:30,21:00,Sexta-feira
+Os Vingativos do Condomínio,2,10:00,20:00,Terça-feira
+Os Vingativos do Condomínio,3,14:30,20:30,Sábado

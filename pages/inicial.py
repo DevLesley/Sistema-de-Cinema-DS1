@@ -1,48 +1,49 @@
 #Bibliotecas
 import streamlit as st
 
+
 #rerun
 if "rerun" not in st.session_state:
     st.session_state.rerun = False
-
-#Cadastro page
-pagina_filmes = st.Page("pages/filmescartaz.py")
-navegacao_filmes = st.navigation([pagina_filmes])
-
-pagina_cadastro = st.Page("pages/cadastro.py")
-navegacao_cadastro = st.navigation([pagina_cadastro])
-
-pagina_relatorio = st.Page("pages/relatoriogeral.py")
-navegacao_relatorio = st.navigation([pagina_relatorio])
-
+    
+#Colunas
+coluna = st.columns(1)
+with coluna[0]:
+    with st.container(border = True):
+        st.image("Assets/CineX.png", width = 950)
 #Titulo
-def func_load(Logado):
-    st.title("Bem vindo à pagina inicial!")
-#Cabeçalho
-    st.header("Sistema Cinema DS")
-#Campo de escolha:
-    Opcao = st.selectbox(
-        "Selecione a opção desejada:",
-        [ 
-        "Filmes disponíveis",
-        "Cadastrar Convidado",
-        "Relatório geral"
-        ]
-        )
-    return Opcao
-if st.session_state == False:
-    func_load(1)
-Opcao = func_load(1)
-#Botão:
-Seguir = st.button("Confirma")
 
-#Navegação
-if Opcao == "Filmes disponíveis" and Seguir == True:
-    st.session_state.rerun = True
-    navegacao_filmes.run()
-if Opcao == "Cadastrar Convidado" and Seguir == True:
-    st.session_state.rerun = True
-    navegacao_cadastro.run()
-if Opcao == "Relatório geral" and Seguir == True:
-    st.session_state.rerun = True
-    navegacao_relatorio.run()
+st.title("Bem vindo à pagina inicial!")
+#Cabeçalho
+st.header("Sistema Cinema DS")
+
+#Colunas
+coluna_1, coluna_2 = st.columns(2)
+
+with coluna_1:
+    with st.container(border = True):
+        botao1 = st.button("🎬 Filmes em Cartaz", use_container_width = True)
+        st.write("Verifique os filmes em cartaz atualmente")
+with coluna_2:
+    with st.container(border = True):
+        botao2 = st.button("👤 Cadastrar Cliente", use_container_width = True)
+        st.write("Cadastro de Clientes para sessões")
+
+coluna_3, coluna_4 = st.columns(2)
+
+with coluna_3:
+    with st.container(border = True):
+        botao3 = st.button("📊 Relatório geral", use_container_width = True)
+        st.write("Relátorio de Dados gerais")
+with coluna_4:
+    with st.container(border = True):
+        botao4 = st.button("🎟️ Verificar sessões", use_container_width = True)
+        st.write("Verifica a lotação e dados das sessões")
+if botao1:
+    st.switch_page("pages/filmescartaz.py")
+if botao2:
+    st.switch_page("pages/cadastro.py")
+if botao3:
+    st.switch_page("pages/relatoriogeral.py")
+if botao4:
+    st.switch_page("pages/sessoes.py")
