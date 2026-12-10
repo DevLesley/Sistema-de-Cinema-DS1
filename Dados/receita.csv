@@ -1,0 +1,2 @@
+﻿id_compra,cliente,filme,sala,dia,horario,assentos,quantidade,valor_unitario,valor_total,forma_pagamento,status,data_compra
+b552463e9c48366e,opp,O Senhor dos Pastéis,1,Terça-feira,16:00,"A1, A2, A3",3,16.00,48.00,Cartão de crédito,Compra confirmada,07/12/2026 14:41:33
